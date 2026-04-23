@@ -17,7 +17,7 @@ const Singuppage = () => {
       email: userData.email, // required
       password: userData.password, // required
     
-      callbackURL: "/",
+      callbackURL: "/"
     });
 }
     return (
